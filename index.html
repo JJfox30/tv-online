@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>TV Online</title>
+    <style>
+      *{box-sizing:border-box}
+      body{
+        margin:0;
+        font-family:Arial,Helvetica,sans-serif;
+        color:#f4f7fb;
+        background:#062544;
+      }
+      .wrap{max-width:64rem;margin:0 auto;padding:1.25rem 1rem 2.5rem}
+      h1{margin:0;font-size:2.4rem;line-height:1.1}
+      h1 .gold{color:#e3b341}
+      .lede{margin:.7rem 0 0;color:#c7d6e8;font-size:1.1rem;line-height:1.5;max-width:42rem}
+      .lede strong{color:#ffffff}
+      .jeju{color:#f2cf7e;font-weight:bold}
+      nav{margin:1.3rem 0 0}
+      nav a{
+        display:inline-block;margin:0 .45rem .55rem 0;padding:.7rem 1.05rem;
+        border:1px solid #e3b341;border-radius:2rem;
+        color:#ffffff;background:#0b345c;text-decoration:none;
+        font-size:1rem;font-weight:bold;
+      }
+      section{margin-top:2.1rem}
+      h2{margin:0 0 .35rem;font-size:1.6rem}
+      .sec-sub{margin:0 0 1rem;color:#c7d6e8;line-height:1.5;font-size:1.02rem}
+      .sec-sub strong{color:#ffffff}
+      .lista{overflow:hidden}
+      a.channel{
+        display:block;width:100%;margin:0 0 .8rem;padding:1.1rem 1.15rem;
+        background:#0b345c;border:2px solid #2b5a8a;border-radius:1rem;
+        color:#ffffff;text-decoration:none;
+      }
+      a.channel:active,a.channel:focus{background:#0e3f6e;border-color:#e3b341}
+      @media (min-width:44rem){
+        a.channel{float:left;width:49%;margin-right:2%}
+        a.channel.par{margin-right:0}
+      }
+      a.channel.anime{padding:.95rem 1.15rem}
+      a.channel.anime .ch-name{font-size:1.2rem}
+      .ch-name{display:block;font-size:1.35rem;font-weight:bold;line-height:1.25}
+      .live{color:#ff6b6b}
+      .ch-desc{display:block;margin-top:.3rem;color:#c7d6e8;font-size:1rem;line-height:1.4}
+      .ch-url{display:block;margin-top:.35rem;color:#f2cf7e;font-size:.95rem;font-weight:bold;word-break:break-all}
+      .note{
+        clear:both;margin-top:.4rem;padding:1rem 1.1rem;border-radius:1rem;
+        border:1px dashed #e3b341;color:#c7d6e8;line-height:1.55;font-size:1rem;
+        background:#051d36;
+      }
+      .note strong{color:#ffffff}
+      footer{
+        clear:both;margin-top:2.6rem;padding-top:1.2rem;
+        border-top:1px solid #2b5a8a;color:#c7d6e8;font-size:1rem;line-height:1.55;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>TV <span class="gold">online</span>, só canal oficial <span class="jeju">제주</span></h1>
+      <p class="lede">Toque num canal para abrir o site oficial aqui mesmo — para voltar à lista, use o botão <strong>voltar</strong> do navegador. Tudo aqui é <strong>gratuito</strong> — TV aberta brasileira, anime e vários canais com anúncios e notícias 24h no YouTube oficial.</p>
+
+      <nav aria-label="Seções da página">
+        <a href="#aberta">TV aberta</a>
+        <a href="#varios">Vários canais grátis</a>
+        <a href="#anime">Anime na Pluto TV</a>
+        <a href="#noticias">Notícias 24h</a>
+      </nav>
+
+      <section id="aberta">
+        <h2>TV aberta brasileira</h2>
+        <p class="sec-sub">Sinal ao vivo nos sites das próprias emissoras.</p>
+        <div class="lista">
+          <a class="channel" target="_top" href="https://globoplay.globo.com">
+            <span class="ch-name"><span class="live">●</span> Globo</span>
+            <span class="ch-desc">Globoplay — plano gratuito, com Conta Globo</span>
+            <span class="ch-url">globoplay.globo.com</span>
+          </a>
+          <a class="channel par" target="_top" href="https://www.sbt.com.br/ao-vivo">
+            <span class="ch-name"><span class="live">●</span> SBT ao vivo</span>
+            <span class="ch-desc">Programação do SBT em tempo real</span>
+            <span class="ch-url">sbt.com.br/ao-vivo</span>
+          </a>
+          <a class="channel" target="_top" href="https://mais.sbt.com.br">
+            <span class="ch-name">+SBT</span>
+            <span class="ch-desc">Streaming gratuito do SBT: novelas, séries e canais</span>
+            <span class="ch-url">mais.sbt.com.br</span>
+          </a>
+          <a class="channel par" target="_top" href="https://www.recordplus.com.br">
+            <span class="ch-name"><span class="live">●</span> Record</span>
+            <span class="ch-desc">RecordPlus — plano Play gratuito</span>
+            <span class="ch-url">recordplus.com.br</span>
+          </a>
+          <a class="channel" target="_top" href="https://www.band.com.br/ao-vivo">
+            <span class="ch-name"><span class="live">●</span> Band ao vivo</span>
+            <span class="ch-desc">Programação da Band em tempo real</span>
+            <span class="ch-url">band.com.br/ao-vivo</span>
+          </a>
+          <a class="channel par" target="_top" href="https://www.redetv.uol.com.br/ao-vivo">
+            <span class="ch-name"><span class="live">●</span> RedeTV!</span>
+            <span class="ch-desc">Programação da RedeTV! ao vivo</span>
+            <span class="ch-url">redetv.uol.com.br/ao-vivo</span>
+          </a>
+          <a class="channel" target="_top" href="https://cultura.uol.com.br/aovivo">
+            <span class="ch-name"><span class="live">●</span> TV Cultura</span>
+            <span class="ch-desc">Programação da TV Cultura ao vivo</span>
+            <span class="ch-url">cultura.uol.com.br/aovivo</span>
+          </a>
+          <a class="channel par" target="_top" href="https://tvbrasil.ebc.com.br">
+            <span class="ch-name"><span class="live">●</span> TV Brasil</span>
+            <span class="ch-desc">Emissora pública da EBC, ao vivo e sob demanda</span>
+            <span class="ch-url">tvbrasil.ebc.com.br</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="varios">
+        <h2>Vários canais, grátis com anúncios</h2>
+        <p class="sec-sub">Dezenas de canais de filmes, séries, desenhos e notícias num lugar só, sem assinatura.</p>
+        <div class="lista">
+          <a class="channel" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Pluto TV</span>
+            <span class="ch-desc">Canais ao vivo e catálogo sob demanda, grátis</span>
+            <span class="ch-url">pluto.tv</span>
+          </a>
+          <a class="channel par" target="_top" href="https://watch.plex.tv">
+            <span class="ch-name"><span class="live">●</span> Plex</span>
+            <span class="ch-desc">Canais ao vivo gratuitos e filmes com anúncios</span>
+            <span class="ch-url">watch.plex.tv</span>
+          </a>
+        </div>
+        <p class="note">Na TV <strong>Samsung</strong> ou <strong>LG</strong>, procure <strong>Samsung TV Plus</strong> ou <strong>LG Channels</strong>: já vêm instalados, com canais gratuitos, sem abrir navegador.</p>
+      </section>
+
+      <section id="anime">
+        <h2>Anime grátis na Pluto TV</h2>
+        <p class="sec-sub">Canais ao vivo 24h, grátis com anúncios e sem cadastro. Toque num nome para abrir a Pluto TV e procure o canal na categoria <strong>Anime</strong> — ou use a busca pelo nome do anime.</p>
+        <div class="lista">
+          <a class="channel anime" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Pluto TV Anime</span>
+          </a>
+          <a class="channel anime par" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Pluto TV Anime Ação</span>
+          </a>
+          <a class="channel anime" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Naruto</span>
+          </a>
+          <a class="channel anime par" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Naruto Shippuden</span>
+          </a>
+          <a class="channel anime" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Boruto</span>
+          </a>
+          <a class="channel anime par" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> One Piece</span>
+          </a>
+          <a class="channel anime" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Death Note</span>
+          </a>
+          <a class="channel anime par" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Hunter x Hunter</span>
+          </a>
+          <a class="channel anime" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Yu-Gi-Oh!</span>
+          </a>
+          <a class="channel anime par" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Inuyasha</span>
+          </a>
+          <a class="channel anime" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Captain Tsubasa</span>
+          </a>
+          <a class="channel anime par" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Super Onze</span>
+          </a>
+          <a class="channel anime" target="_top" href="https://pluto.tv">
+            <span class="ch-name"><span class="live">●</span> Beyblade</span>
+          </a>
+        </div>
+        <p class="note">Além dos canais ao vivo, a Pluto TV tem episódios <strong>sob demanda</strong> para assistir do começo. A grade muda conforme as licenças, então um canal pode entrar ou sair com o tempo.</p>
+      </section>
+
+      <section id="noticias">
+        <h2>Notícias 24h no YouTube oficial</h2>
+        <p class="sec-sub">Canais oficiais das emissoras de notícias. Ao abrir, toque na transmissão marcada como <strong>AO VIVO</strong>.</p>
+        <div class="lista">
+          <a class="channel" target="_top" href="https://www.youtube.com/CNNBrasil">
+            <span class="ch-name"><span class="live">●</span> CNN Brasil</span>
+            <span class="ch-desc">Jornalismo ao vivo o dia todo</span>
+            <span class="ch-url">youtube.com/CNNBrasil</span>
+          </a>
+          <a class="channel par" target="_top" href="https://www.youtube.com/@jovempannews">
+            <span class="ch-name"><span class="live">●</span> Jovem Pan News</span>
+            <span class="ch-desc">Jornais e debates ao vivo</span>
+            <span class="ch-url">youtube.com/@jovempannews</span>
+          </a>
+          <a class="channel" target="_top" href="https://www.youtube.com/recordnews">
+            <span class="ch-name"><span class="live">●</span> Record News</span>
+            <span class="ch-desc">Notícias ao vivo da Record News</span>
+            <span class="ch-url">youtube.com/recordnews</span>
+          </a>
+          <a class="channel par" target="_top" href="https://www.youtube.com/@sbtnews">
+            <span class="ch-name"><span class="live">●</span> SBT News</span>
+            <span class="ch-desc">Telejornais do SBT News ao vivo</span>
+            <span class="ch-url">youtube.com/@sbtnews</span>
+          </a>
+        </div>
+      </section>
+
+      <footer>
+        <p>Só canais oficiais e gratuitos — nada de agregador não oficial.<br />Professor Jordan Felipe <span class="jeju">· 제주</span></p>
+      </footer>
+    </div>
+  </body>
+</html>
